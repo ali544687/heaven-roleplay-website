@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Heaven Roleplay — your story, your city.">
+<title>Heaven Roleplay | Your Story Starts Here</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="mark">H</span><span>HEAVEN <small>ROLEPLAY</small></span></a>
+  <button class="menu" aria-label="Open menu" onclick="document.body.classList.toggle('open')">☰</button>
+  <nav><a class="active" href="index.html">Home</a><a href="forum.html">Forums</a><a href="#about">About</a><a href="#join">Join us</a></nav>
+  <a class="nav-button" href="#join">START PLAYING <b>↗</b></a>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="eyebrow"><i></i> YOUR CITY. YOUR STORY.</div>
+    <h1>CREATE YOUR<br><em>OWN DESTINY.</em></h1>
+    <p class="hero-copy">Welcome to Heaven Roleplay. Find your place in the city, build your future, and become part of a community where every story matters.</p>
+    <div class="actions"><a class="btn gold" href="#join">JOIN THE CITY <b>↗</b></a><a class="btn outline" href="forum.html">EXPLORE FORUMS</a></div>
+    <div class="hero-caption"><span></span> SERIOUS ROLEPLAY &nbsp;·&nbsp; COMMUNITY FIRST</div>
+  </div>
+  <div class="hero-watermark">HEAVEN <b>RP</b></div>
+  <div class="hero-foot"><span>LOS SANTOS · SAN ANDREAS</span><span>EST. 2026</span></div>
+</section>
+<div class="ticker"><div>YOUR LIFE. YOUR CHOICES. YOUR LEGACY.　✦　YOUR LIFE. YOUR CHOICES. YOUR LEGACY.　✦　</div></div>
+<section class="section" id="about">
+  <div class="kicker">01 / WELCOME TO HEAVEN</div>
+  <div class="intro-grid"><h2>NOT JUST A SERVER.<br><em>A NEW BEGINNING.</em></h2>
+  <div><p class="lead">Every player has a story. This is where yours begins.</p><p>Build a career, start a business, protect the city, meet new people, or create your own path. Heaven Roleplay is your world to shape.</p><a class="underlink" href="forum.html">MEET THE COMMUNITY <b>↗</b></a></div></div>
+</section>
+<section class="cards">
+  <article class="info-card"><span>01</span><div><h3>FIND YOUR PATH</h3><p>Create your character and decide who you want to become.</p></div></article>
+  <article class="info-card"><span>02</span><div><h3>BUILD CONNECTIONS</h3><p>Meet people, join organizations, and make lasting memories.</p></div></article>
+  <article class="info-card"><span>03</span><div><h3>MAKE YOUR MARK</h3><p>Take part in a living city shaped by its community.</p></div></article>
+</section>
+<section class="join" id="join"><div class="join-content"><div class="kicker">02 / YOUR NEXT CHAPTER</div><h2>YOUR STORY<br><em>STARTS HERE.</em></h2><p>Read the rules, connect with the community, and get ready to enter the city.</p><div class="actions"><a class="btn gold" href="forum.html">VISIT THE FORUM <b>↗</b></a><a class="btn outline" href="https://discord.com/" target="_blank" rel="noopener">DISCORD <b>↗</b></a></div><small>Before publishing, replace the Discord link and add your FiveM server connection details.</small></div></section>
+</main>
+<footer><a class="brand" href="index.html"><span class="mark">H</span><span>HEAVEN <small>ROLEPLAY</small></span></a><span>© 2026 HEAVEN ROLEPLAY</span><a href="forum.html">FORUMS ↗</a></footer>
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const el=document.querySelector(a.getAttribute('href'));if(el){e.preventDefault();el.scrollIntoView({behavior:'smooth'});document.body.classList.remove('open')}}));
+</script>
+</body></html>
